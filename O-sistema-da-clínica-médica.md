@@ -1,0 +1,1 @@
+Olá, o sistema da clínica médica foi desenvolvido para fins acadêmicos. Fiz o sistema no segundo semestre da minha primeira graduação que foi em Análise e Desenvolvimento de Sistema pela Unip, o trabalho todo foi desenvolvido em linguagem C.
